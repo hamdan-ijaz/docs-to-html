@@ -1,0 +1,14 @@
+{
+    "name": "local/docx-to-html-tool",
+    "description": "CLI tool that converts daily .docx files into semantic static HTML pages, with style-based mapping and a heuristic fallback for unstyled content.",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpword": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
